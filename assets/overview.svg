@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d">
+<title id="t">Forward-looking guidance</title>
+<desc id="d">A planner writes operations o1 to o5. While operation o2 runs through the retriever, the extractor and the reasoner, the remaining operations G2 = (o3, o4, o5) are added to the inputs of the extractor and the reasoner.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f8a62"/></marker>
+</defs>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.box{fill:#f9fafb;stroke:#d1d5db;stroke-width:1.5}
+.lbl{font-size:17px;font-weight:600;fill:#111827}
+.op{font-size:17px;font-style:italic;font-family:Georgia,'Times New Roman',serif}
+.note{font-size:14px;fill:#6b7280}
+.side{font-size:13px;font-weight:600;fill:#9ca3af;letter-spacing:.08em}
+.green{fill:#0f8a62}
+.line{stroke:#4b5563;stroke-width:1.8;fill:none}
+.gline{stroke:#0f8a62;stroke-width:2.2;fill:none}
+</style>
+<rect x="1" y="1" width="958" height="398" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+<text class="side" x="32" y="40">PLAN</text>
+<rect class="box" x="32" y="76" width="150" height="48" rx="10"/>
+<text class="lbl" x="107" y="106" text-anchor="middle">Question</text>
+<path class="line" d="M182 100H226" marker-end="url(#a)"/>
+<rect class="box" x="230" y="76" width="122" height="48" rx="10"/>
+<text class="lbl" x="291" y="106" text-anchor="middle">Planner</text>
+<path class="line" d="M352 100H394" marker-end="url(#a)"/>
+<circle cx="420" cy="100" r="20" fill="#111827"/>
+<text class="op" x="420" y="105" text-anchor="middle" fill="#ffffff">o₁</text>
+<path d="M440 100H493" stroke="#4b5563" stroke-width="2.5"/>
+<circle cx="520" cy="100" r="28" fill="none" stroke="#b7ead3" stroke-width="7"/>
+<circle cx="520" cy="100" r="20" fill="#0f7a58"/>
+<text class="op" x="520" y="105" text-anchor="middle" fill="#ffffff">o₂</text>
+<path d="M552 100H598" stroke="#9ca3af" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+<rect x="600" y="70" width="300" height="60" rx="30" fill="#ecfdf5" stroke="#1aa874" stroke-width="2" stroke-dasharray="8 6"/>
+<g fill="#ffffff" stroke="#1aa874" stroke-width="2"><circle cx="650" cy="100" r="20"/><circle cx="750" cy="100" r="20"/><circle cx="850" cy="100" r="20"/></g>
+<text class="op green" x="650" y="105" text-anchor="middle">o₃</text>
+<text class="op green" x="750" y="105" text-anchor="middle">o₄</text>
+<text class="op green" x="850" y="105" text-anchor="middle">o₅</text>
+<text class="op green" x="750" y="54" text-anchor="middle">G₂ = (o₃, o₄, o₅)</text>
+<text class="side" x="32" y="238">EXECUTE o₂</text>
+<path class="line" d="M520 128V188H320V258" marker-end="url(#a)"/>
+<path class="gline" d="M750 130V200H540V258" marker-end="url(#g)"/>
+<path class="gline" d="M750 200V258" marker-end="url(#g)"/>
+<text class="note green" x="760" y="232">forward-looking guidance</text>
+<rect class="box" x="240" y="262" width="160" height="52" rx="10"/>
+<text class="lbl" x="320" y="294" text-anchor="middle">Retriever</text>
+<path class="line" d="M400 288H456" marker-end="url(#a)"/>
+<rect x="460" y="262" width="160" height="52" rx="10" fill="#ecfdf5" stroke="#1aa874" stroke-width="2"/>
+<text class="lbl" x="540" y="294" text-anchor="middle">Extractor</text>
+<path class="line" d="M620 288H666" marker-end="url(#a)"/>
+<rect x="670" y="262" width="160" height="52" rx="10" fill="#ecfdf5" stroke="#1aa874" stroke-width="2"/>
+<text class="lbl" x="750" y="294" text-anchor="middle">Reasoner</text>
+<path class="line" d="M830 288H866" marker-end="url(#a)"/>
+<text class="op" x="898" y="294" text-anchor="middle" fill="#111827">r₂</text>
+<text class="note" x="480" y="362" text-anchor="middle">No extra model calls and no extra retrieval: the planner has already written G₂.</text>
+</svg>
